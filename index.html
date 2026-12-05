@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mudit Pandey's personal portfolio: story, thoughts, goals, inspiration and growth.">
+<title>Mudit Pandey | A Work in Progress</title>
+<link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="#home">MUDIT<span>.</span></a>
+  <button class="menu" aria-label="Open menu">☰</button>
+  <nav><a href="#story">Story</a><a href="#poem">Poem</a><a href="#tree">My Tree</a><a href="#goals">Goals</a><a href="#assemble">Hero Mindset</a><a href="#inspiration">Inspiration</a></nav>
+</header>
+<main>
+<section class="hero wrap" id="home">
+  <div class="hero-copy reveal">
+    <p class="eyebrow">PERSONAL PORTFOLIO · A WORK IN PROGRESS</p>
+    <h1>Dream big.<br><em>Grow deep.</em></h1>
+    <p class="intro">I'm Mudit Pandey — a commerce student, curious mind, future finance professional and aspiring entrepreneur. This is my little corner of the internet: my story, my thoughts, and the future I'm working toward.</p>
+    <div class="actions"><a class="btn dark" href="#story">Read my story ↗</a><a class="btn outline" href="#tree">Explore my tree ↓</a></div>
+    <div class="micro">Curiosity in my mind. Ambition in my heart. Growth in every step.</div>
+  </div>
+  <div class="photo-area reveal">
+    <div class="photo-frame main-photo"><img id="profilePhoto" src="mudit-varanasi.png" alt="Mudit sitting beside the ghats at sunset"></div>
+    <div class="photo-gallery">
+      <figure><img src="mudit-interior.jpg" alt="Mudit relaxing on a sofa in a bright modern interior"><figcaption>Quiet confidence · Everyday moments</figcaption></figure>
+      <figure><img src="mudit-varanasi.png" alt="Mudit at the riverside steps at sunset"><figcaption>Golden hour · Varanasi-inspired frame</figcaption></figure>
+    </div>
+    <p class="photo-note">MUDIT · PERSONAL MOMENTS</p>
+  </div>
+</section>
+
+<section class="wrap section split" id="story">
+  <div class="section-title reveal"><p class="eyebrow">MY STORY</p><h2>A young mind<br>with a wide horizon.</h2></div>
+  <div class="story-text reveal">
+    <p>I'm Mudit — currently a Class 12 commerce student, learning about accounts, economics, business and the choices that shape our future. I don't have every answer yet, and I don't need to pretend that I do. I'm at the beginning of a journey, with plenty to learn and a lot to imagine.</p>
+    <p>I’m fascinated by the world of finance, leadership and entrepreneurship: how money moves, how organisations grow, how people make decisions, and how a thoughtful idea can become something real. I want to build a life with independence, knowledge, purpose and the ability to create opportunities.</p>
+    <p>This website is not a trophy shelf. It is a living notebook—a place to track my goals, collect inspiration, share thoughts and remind myself that every big future starts with small work today.</p>
+    <blockquote>“I may be at the beginning of my story, but I’m already choosing the direction.”</blockquote>
+  </div>
+</section>
+
+<section class="wrap section" id="poem">
+  <div class="section-title centered reveal"><p class="eyebrow">A LITTLE POEM FOR MY JOURNEY</p><h2>Roots &amp; Rising</h2><p class="sub">Original poem · for the person I'm becoming</p></div>
+  <article class="poem reveal">
+    <p>Somewhere between a dream and dawn,<br>A quiet plan is being drawn.<br>Not built of fame, not made of gold,<br>But shaped by lessons, brave and bold.</p>
+    <p>I'll learn when days are moving slow,<br>I'll take one step, then one more go.<br>And when the road bends out of sight,<br>I'll keep my purpose as my light.</p>
+    <p>Let roots run deep, let branches rise,<br>Let patience meet ambitious skies.<br>For who I am and who I'll be<br>Grow from the work no one can see.</p>
+    <div class="poem-sign">— Mudit's journey</div>
+  </article>
+</section>
+
+<section class="wrap section tree-section" id="tree">
+  <div class="section-title centered reveal"><p class="eyebrow">MY INTERACTIVE TREE</p><h2>My roots. My branches. My future.</h2><p class="sub">Tap a glowing node to discover what it means. The tree grows with every goal I complete.</p></div>
+  <div class="tree-stage reveal">
+    <div class="tree-glow"></div>
+    <svg class="tree-svg" viewBox="0 0 700 510" role="img" aria-label="An animated tree representing Mudit's values, goals and support">
+      <defs><linearGradient id="bark" x1="0" x2="1"><stop offset="0" stop-color="#73533b"/><stop offset=".5" stop-color="#a57b52"/><stop offset="1" stop-color="#674a35"/></linearGradient>
+      <linearGradient id="leafGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9ba987"/><stop offset="1" stop-color="#526b4b"/></linearGradient>
+      <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+      <path class="branch" d="M350 420 C350 310 340 230 350 150 M350 255 C270 220 235 165 200 120 M350 270 C430 220 470 160 505 110 M348 330 C265 300 205 280 155 230 M355 330 C445 300 520 270 560 220" fill="none" stroke="url(#bark)" stroke-width="24" stroke-linecap="round"/>
+      <path class="branch-thin" d="M350 250 C300 200 290 155 285 110 M350 230 C395 185 400 140 410 100 M270 220 C220 205 180 175 155 150 M455 210 C500 190 530 160 545 135" fill="none" stroke="#99704b" stroke-width="10" stroke-linecap="round"/>
+      <g class="canopy">
+        <ellipse cx="350" cy="105" rx="100" ry="78" fill="url(#leafGrad)"/><ellipse cx="235" cy="145" rx="90" ry="75" fill="url(#leafGrad)"/>
+        <ellipse cx="465" cy="145" rx="90" ry="75" fill="url(#leafGrad)"/><ellipse cx="175" cy="220" rx="75" ry="65" fill="url(#leafGrad)"/>
+        <ellipse cx="530" cy="220" rx="75" ry="65" fill="url(#leafGrad)"/><ellipse cx="350" cy="210" rx="105" ry="78" fill="url(#leafGrad)"/>
+      </g>
+      <path class="roots" d="M350 420 C310 445 260 460 210 475 M350 420 C390 445 450 460 500 475 M350 420 C340 460 340 475 340 490 M350 430 C290 430 260 425 230 410 M350 430 C410 430 445 425 475 410" fill="none" stroke="#99704b" stroke-width="11" stroke-linecap="round"/>
+    </svg>
+    <button class="node n-values" data-node="values"><span>ROOTS</span><small>Values</small></button>
+    <button class="node n-core" data-node="core"><span>TRUNK</span><small>My identity</small></button>
+    <button class="node n-learn" data-node="learning"><span>BRANCH</span><small>Learning</small></button>
+    <button class="node n-ambition" data-node="ambition"><span>BRANCH</span><small>Ambition</small></button>
+    <button class="node n-mind" data-node="mindset"><span>BRANCH</span><small>Mindset</small></button>
+    <button class="node n-support" data-node="support"><span>BRANCH</span><small>Support</small></button>
+    <button class="node n-impact" data-node="impact"><span>FRUIT</span><small>Impact</small></button>
+  </div>
+  <div class="tree-detail" id="treeDetail"><p class="eyebrow">PICK A TREE NODE</p><h3>A strong future needs strong roots.</h3><p>Click one of the glowing nodes on the tree to see its meaning and my personal promise.</p></div>
+</section>
+
+<section class="wrap section" id="goals">
+  <div class="section-title reveal"><p class="eyebrow">MY GOAL CHECKLIST</p><h2>Big plans.<br>Small actions. Real progress.</h2><p class="sub">Tick things off as you work on them. Your progress is saved in this browser.</p></div>
+  <div class="goal-board">
+    <div class="goal-group"><h3>📚 Student &amp; CA pathway</h3>
+      <label><input type="checkbox" data-task="board"> Prepare well for Class 12 board exams</label>
+      <label><input type="checkbox" data-task="accounts"> Strengthen Accountancy fundamentals</label>
+      <label><input type="checkbox" data-task="math"> Improve Core Maths step by step</label>
+      <label><input type="checkbox" data-task="ca"> Explore and prepare for the CA journey</label>
+      <label><input type="checkbox" data-task="college"> Research good B.Com colleges and options</label>
+    </div>
+    <div class="goal-group"><h3>💼 Career &amp; business</h3>
+      <label><input type="checkbox" data-task="finance"> Learn finance, markets and business basics</label>
+      <label><input type="checkbox" data-task="skills"> Build communication and digital skills</label>
+      <label><input type="checkbox" data-task="projects"> Complete practical projects for my portfolio</label>
+      <label><input type="checkbox" data-task="entrepreneur"> Study how real businesses solve problems</label>
+      <label><input type="checkbox" data-task="leadership"> Learn leadership, management and responsibility</label>
+    </div>
+    <div class="goal-group"><h3>🌱 Personal growth</h3>
+      <label><input type="checkbox" data-task="routine"> Build a sustainable daily routine</label>
+      <label><input type="checkbox" data-task="reading"> Read and take useful notes regularly</label>
+      <label><input type="checkbox" data-task="health"> Take care of sleep, health and energy</label>
+      <label><input type="checkbox" data-task="reflection"> Review my goals every month</label>
+      <label><input type="checkbox" data-task="giveback"> Find ways to help people around me</label>
+    </div>
+  </div>
+  <div class="progress-wrap"><div class="progress-top"><span>MY PROGRESS</span><strong id="progressText">0 / 15 completed</strong></div><div class="progress-track"><div id="progressBar"></div></div><button id="resetTasks" class="reset">Reset checklist</button></div>
+</section>
+
+<section class="wrap section" id="why">
+  <div class="section-title centered reveal"><p class="eyebrow">THE WHY BEHIND MY GOALS</p><h2>Questions worth thinking about</h2><p class="sub">My current answers—thoughtful, realistic, and open to change as I gain experience.</p></div>
+  <div class="why-grid">
+    <article class="why-card reveal"><span>01 · PROFESSIONAL PATH</span><h3>Why CA?</h3><p>I'm interested in CA because it can build a rigorous foundation in accounting, audit, tax, business law and financial reporting. These skills can help me understand how organisations work, make responsible financial decisions and earn professional credibility. I know it takes sustained effort, so I want to approach it with realistic preparation and keep learning from the process.</p><div class="data-note">FACT CHECK · ICAI's CA pathway includes Foundation, Intermediate and Final stages, with practical training requirements. Verify current rules directly with ICAI before planning an attempt.</div></article>
+    <article class="why-card reveal"><span>02 · BUILDING SOMETHING</span><h3>Why entrepreneur?</h3><p>Entrepreneurship attracts me because it combines problem-solving, creativity, responsibility and the chance to build something useful. I want to learn how to spot genuine needs, test ideas, manage money and create value for customers—not just chase a title or quick profit.</p><div class="data-note">REALITY CHECK · New ventures face uncertainty; customer research, cash-flow discipline and learning from small experiments matter.</div></article>
+    <article class="why-card reveal"><span>03 · LEADERSHIP</span><h3>Why bank CEO?</h3><p>The idea interests me because banking sits close to savings, credit, businesses and the wider economy. A bank CEO has to balance trust, risk, customer service, technology, regulation and long-term stability. I admire the scale of that responsibility, and I know it would require years of learning, experience and strong ethical judgment.</p><div class="data-note">DATA POINT · RBI regulates banks in India; bank leadership works within strict governance, risk and compliance frameworks.</div></article>
+    <article class="why-card reveal"><span>04 · PERSONAL SUCCESS</span><h3>Why financial independence?</h3><p>To me, money should create security, freedom to make thoughtful choices, and the ability to support people and ideas I care about. I want to build wealth through skills, useful work, disciplined decisions and patience—while remembering that character and relationships matter too.</p><div class="data-note">MY PRINCIPLE · Wealth is a tool; how I earn it and what I do with it matter just as much.</div></article>
+  </div>
+</section>
+
+<section class="wrap section assemble-section" id="assemble">
+  <div class="assemble-card reveal">
+    <div class="assemble-orbit" aria-hidden="true"><span>✦</span><i></i><b></b></div>
+    <p class="eyebrow">THE HERO'S MINDSET · MARVEL-INSPIRED</p>
+    <h2>Not waiting to be a hero.<br><em>Building the strength to become one.</em></h2>
+    <p>My own “Avengers outlook”: learn from every setback, stay loyal to my values, think beyond myself, and bring different strengths together to solve bigger problems. No superpowers required—just courage, discipline, teamwork and a little imagination.</p>
+    <div class="hero-values"><span>COURAGE</span><span>KNOWLEDGE</span><span>TEAMWORK</span><span>RESPONSIBILITY</span></div>
+    <p class="assemble-note">A fan-inspired tribute to the spirit of assembling—not an official Marvel or Avengers page.</p>
+  </div>
+</section>
+
+<section class="wrap section" id="inspiration">
+  <div class="section-title reveal"><p class="eyebrow">CREATORS &amp; IDEAS THAT INSPIRE ME</p><h2>Entertainment, curiosity<br>and learning.</h2><p class="sub">These are links to their official YouTube channels; open them and explore their videos.</p></div>
+  <div class="creator-grid">
+    <a class="creator reveal" href="https://www.youtube.com/@Mythpat" target="_blank" rel="noopener"><span class="creator-icon">M</span><div><h3>Mythpat</h3><p>Gaming, comedy and creative entertainment</p><small>Open YouTube channel ↗</small></div></a>
+    <a class="creator reveal" href="https://www.youtube.com/@SarthakSachdeva" target="_blank" rel="noopener"><span class="creator-icon">S</span><div><h3>Sarthak Sachdeva</h3><p>Creator content and ideas to explore</p><small>Open YouTube channel ↗</small></div></a>
+    <a class="creator reveal" href="https://www.youtube.com/@MrBeast" target="_blank" rel="noopener"><span class="creator-icon">B</span><div><h3>MrBeast</h3><p>Big-scale videos, challenges and philanthropy</p><small>Open YouTube channel ↗</small></div></a>
+  </div>
+  <p class="creator-note">Channel handles can change; if a link doesn't resolve, search the creator's name on YouTube and choose their verified/official channel.</p>
+</section>
+
+<section class="wrap section contact" id="contact"><div class="contact-box reveal"><p class="eyebrow">THE STORY IS STILL UNFOLDING</p><h2>One day, these plans<br>will have their own chapters.</h2><p>For now, I'm learning, thinking, trying and growing. This site will grow with me.</p><a class="btn dark" href="#home">Back to the beginning ↑</a></div></section>
+</main>
+<footer><span>© <span id="year"></span> Mudit Pandey</span><span>Personal portfolio · Made to grow</span></footer>
+</body></html>
